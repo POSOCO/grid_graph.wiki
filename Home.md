@@ -10,6 +10,8 @@ Learn Neo4j Graph DB - https://www.tutorialspoint.com/neo4j/neo4j_data_model.htm
 
 Neo4j Official training page - https://neo4j.com/online_training/graphdatabases/?aliId=TmFnYXN1ZGhpciBQdWxsYS9uYWdhc3VkaGlyQHBvc29jby5pbg%3D%3D
 
+Neo4j guide to csv import - https://neo4j.com/developer/guide-import-csv/
+
 #### Motivation to use graph database
 1. Save ourselves from writing joins since huge db queries are tough to remember and maintain.
 2. Query language that is easy to use.
