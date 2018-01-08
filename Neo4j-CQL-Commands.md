@@ -1,3 +1,8 @@
+## Execute CQL commands in neo4j desktop
+1. Change the configuration of neo4j db to allow cql execution. To do this go the settings section of the manage db window and uncomment the line ```dbms.shell.enabled=true```
+2. Keep the files to import in ***import*** folder of the 'C:\Users\username\AppData\Roaming\Neo4j Desktop\Application\neo4jDatabases\database-xyz\installation-3.3.1\import'
+3. Open command window in ***bin*** folder 'C:\Users\username\AppData\Roaming\Neo4j Desktop\Application\neo4jDatabases\database-xyz\installation-3.3.1\bin' and execute the command ```.\neo4j-shell.bat -file ..\import\load_765_kv_lines.cql```
+
 ## Create and return a node/relationship
 ### Using *CREATE* Command
 ```cql
