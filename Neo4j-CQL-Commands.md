@@ -247,3 +247,7 @@ WITH line_owners_names[i] AS line_owner_name, lineEl
 MERGE (line_owner:Owner { name: line_owner_name })
 MERGE (lineEl)-[:OWNED_BY]->(line_owner)
 ```
+
+## Getting db information
+1. ```CALL db.constraints``` to get the database constraints information
+2. ```CALL db.schema()``` to get the database schema information
