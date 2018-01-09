@@ -14,6 +14,8 @@ Neo4j Official training page - https://neo4j.com/online_training/graphdatabases/
 
 Neo4j guide to csv import - https://neo4j.com/developer/guide-import-csv/
 
+Neo4j HTTP client - http://neo4j.com/docs/developer-manual/current/http-api/ , https://neo4j.com/docs/rest-docs/current/
+
 #### Motivation to use graph database
 1. Save ourselves from writing joins since huge db queries are tough to remember and maintain.
 2. Query language that is easy to use.
