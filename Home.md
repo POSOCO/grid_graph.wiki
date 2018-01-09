@@ -2,6 +2,8 @@ Neo4j introduction video - https://youtu.be/NO3C-CWykkY
 
 Neo4j Ref card - https://neo4j.com/docs/cypher-refcard/current/
 
+Arrow Tool for schema design - http://www.apcjones.com/arrows/
+
 Cypher Commands CheatSheet - https://gist.github.com/DaniSancas/1d5265fc159a95ff457b940fc5046887
 
 RDBMS to Graph DB - https://www.youtube.com/watch?v=zRYxJvjB0jQ
