@@ -14,6 +14,8 @@ Neo4j Official training page - https://neo4j.com/online_training/graphdatabases/
 
 Neo4j guide to csv import - https://neo4j.com/developer/guide-import-csv/
 
+Access google spredsheets using node js - http://voidcanvas.com/node-js-googleapis-v4-spreadsheet/
+
 Neo4j HTTP client - http://neo4j.com/docs/developer-manual/current/http-api/ , https://neo4j.com/docs/rest-docs/current/
 
 #### Motivation to use graph database
