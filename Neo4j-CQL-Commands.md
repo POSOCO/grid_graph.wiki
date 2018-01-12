@@ -2,6 +2,7 @@
 1. Change the configuration of neo4j db to allow cql execution. To do this go the settings section of the manage db window and uncomment the line ```dbms.shell.enabled=true```
 2. Keep the files to import in ***import*** folder of the 'C:\Users\username\AppData\Roaming\Neo4j Desktop\Application\neo4jDatabases\database-xyz\installation-3.3.1\import'
 3. Open command window in ***bin*** folder 'C:\Users\username\AppData\Roaming\Neo4j Desktop\Application\neo4jDatabases\database-xyz\installation-3.3.1\bin' and execute the command ```.\neo4j-shell.bat -file ..\import\load_765_kv_lines.cql```
+4. Dump database using ```./neo4j-admin.bat dump --database=graph.db --to=/neo4jbackups/graph.db/2018-01-12.dump``` command which dumps the database named graph.db to a file location named ```C/neo4jbackups/graph.db/2018-01-12.dump```. The command should be run in the bin folder ('C:\Users\username\AppData\Roaming\Neo4j Desktop\Application\neo4jDatabases\database-xyz\installation-3.3.1\bin'). Refer https://neo4j.com/docs/operations-manual/current/tools/dump-load/
 
 ## Create and return a node/relationship
 ### Using *CREATE* Command
