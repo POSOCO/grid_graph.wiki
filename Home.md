@@ -25,3 +25,6 @@ Neo4j HTTP client - http://neo4j.com/docs/developer-manual/current/http-api/ , h
 
 ### Interesting Facts and applications
 1. Neo4j used to investigate Panama Papers by ICIJ - https://www.youtube.com/watch?v=S20XMQyvANY&t=1727s https://www.youtube.com/watch?v=P_2qCZGj430
+
+### Todos
+* Create voltage value numeric fields in voltage nodes which might be useful for queries
