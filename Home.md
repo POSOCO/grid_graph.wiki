@@ -36,3 +36,5 @@ return ss1_name,owner1_names,ss2_name,owner2_names,l.id,l_owner_names,voltage_le
 ![Grid Elements DB Schema](https://github.com/POSOCO/grid_graph/raw/master/images/Grid_Elements_Schema.jpg)
 
 ![Grid Elements DB Schema](https://github.com/POSOCO/grid_graph/raw/master/images/Grid_Elements_Schema_Neo4j.jpg)
+
+Feel free to read other pages of this wiki. Links are on the top right side panel. ✨ 😄 ✨
