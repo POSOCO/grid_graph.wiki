@@ -1,30 +1,23 @@
-Neo4j introduction video - https://youtu.be/NO3C-CWykkY
+## Introduction
+This project tries to create a graph database of grid elements in the Important Grid Elements Excel sheet maintained by WRLDC.
 
-Neo4j Ref card - https://neo4j.com/docs/cypher-refcard/current/
+Using the csv files and cql (Cypher Query Language) files we load the data into the graph database. Once the data is loaded, we can query the data about the elements.
 
-Arrow Tool for schema design - http://www.apcjones.com/arrows/
+The advantage of using a graph database is that it is a schema less database, hence it is comparatively easy to change or modify the data schema. On the other hand the graph database we are using doesn't have sophisticated constraints compared to traditional relational databases. Hence we need to be careful while creating/modifying nodes and relationships in the graph database.
 
-Cypher Commands CheatSheet - https://gist.github.com/DaniSancas/1d5265fc159a95ff457b940fc5046887
+The major advantage of using a graph database is that querying is more easy and more performant when the links between nodes is more and frequently queried since the joins are hard-stored in the database.
 
-RDBMS to Graph DB - https://www.youtube.com/watch?v=zRYxJvjB0jQ
+The next step would be to parse the topology dump file from SCADA and create the graph database.
 
-Learn Neo4j Graph DB - https://www.tutorialspoint.com/neo4j/neo4j_data_model.htm
+## How this Database was created
+* Using the csv files and cql (Cypher Query Language) files we load the data into the graph database. Once the data is loaded, we can query the data about the elements.
 
-Neo4j Official training page - https://neo4j.com/online_training/graphdatabases/?aliId=TmFnYXN1ZGhpciBQdWxsYS9uYWdhc3VkaGlyQHBvc29jby5pbg%3D%3D
+![Neo4j Browser Screen](url)
 
-Neo4j guide to csv import - https://neo4j.com/developer/guide-import-csv/
+Example of querying all the lines from the database. Note the length of the query
+![Line Fetch Query](url)
 
-Access google spredsheets using node js - http://voidcanvas.com/node-js-googleapis-v4-spreadsheet/
+Bus Reactors and ICTs queries
+![Bus Reactors Query](url)
 
-Neo4j HTTP client - http://neo4j.com/docs/developer-manual/current/http-api/ , https://neo4j.com/docs/rest-docs/current/
-
-#### Motivation to use graph database
-1. Save ourselves from writing joins since huge db queries are tough to remember and maintain.
-2. Query language that is easy to use.
-3. Performance benifits
-
-### Interesting Facts and applications
-1. Neo4j used to investigate Panama Papers by ICIJ - https://www.youtube.com/watch?v=S20XMQyvANY&t=1727s https://www.youtube.com/watch?v=P_2qCZGj430
-
-### Todos
-* Create voltage value numeric fields in voltage nodes which might be useful for queries
+![ICTs Query](url)
