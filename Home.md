@@ -37,4 +37,10 @@ return ss1_name,owner1_names,ss2_name,owner2_names,l.id,l_owner_names,voltage_le
 
 ![Grid Elements DB Schema](https://github.com/POSOCO/grid_graph/raw/master/images/Grid_Elements_Schema_Neo4j.jpg)
 
+## Creating websites using the api of the neo4j server
+
+Neo4j database gives a REST api end point which can be used for querying cql commands. This feature can be used to create a server that can serve user interfaces like the following. The page shown below helps us to search and filter lines in the Neo4j database using the REST api endpoint.
+
+![Lines Browsing Page](https://github.com/POSOCO/grid_graph/raw/master/images/Lines_Browsing_Page.jpg)
+
 Feel free to read other pages of this wiki. Links are on the top right side panel. ✨ 😄 ✨
